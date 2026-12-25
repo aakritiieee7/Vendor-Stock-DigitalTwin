@@ -1,42 +1,30 @@
-// Thin data layer. Today every function returns sample data.
-// To connect the FastAPI backend, set VITE_USE_API=true in a .env file
-// and make the endpoints below return the same shapes.
+import { createClient } from "@supabase/supabase-js";
 
-import { KPIS, DEPOTS, ATTENTION, ORDERS, TRANSFERS, DATA_CHECKS } from "../data/sampleData.js";
+const url = import.meta.env.VITE_SUPABASE_URL;
+const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+export const auth = url && key ? createClient(url, key).auth : null;
+const base = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
 
-const USE_API = import.meta.env.VITE_USE_API === "true";
-
-async function get(path, fallback) {
-  if (!USE_API) return fallback;
-  const res = await fetch(`/api${path}`);
-  if (!res.ok) throw new Error(`GET ${path} failed: ${res.status}`);
-  return res.json();
-}
-
-async function post(path, body) {
-  if (!USE_API) return { ok: true };
-  const res = await fetch(`/api${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  });
-  if (!res.ok) throw new Error(`POST ${path} failed: ${res.status}`);
-  return res.json();
+async function request(path, body) {
+  const session = (await auth?.getSession())?.data.session;
+  const headers = session ? { Authorization: `Bearer ${session.access_token}` } : {};
+  if (typeof body === "string") headers["Content-Type"] = "application/json";
+  const res = await fetch(base + "/api" + path, { method: body ? "POST" : "GET", headers, body, cache: "no-store" });
+  const data = await res.json().catch(() => null);
+  if (!res.ok || !data) throw new Error(data?.detail || "Cannot reach StockTwin API. Check the backend URL.");
+  return data;
 }
 
 export const api = {
-  overview: () => get("/overview", { kpis: KPIS, depots: DEPOTS, attention: ATTENTION }),
-  orders: () => get("/orders", ORDERS),
-  transfers: () => get("/transfers", TRANSFERS),
-  dataChecks: () => get("/data/checks", DATA_CHECKS),
-  approveOrder: (id, qty) => post(`/orders/${id}/approve`, { qty }),
-  approveTransfer: (id) => post(`/transfers/${id}/approve`, {}),
-  uploadSales: async (file) => {
-    if (!USE_API) return { ok: true, name: file.name };
+  assistantStatus: () => request("/assistant/status"),
+  chat: payload => request("/assistant/chat",JSON.stringify(payload)),
+  india: () => request("/benchmark/india"),
+  plan: () => request("/plan"),
+  sample: base + "/api/benchmark/sample",
+  template: base + "/api/template",
+  uploadSales(file) {
     const form = new FormData();
     form.append("file", file);
-    const res = await fetch("/api/data/upload", { method: "POST", body: form });
-    if (!res.ok) throw new Error(`Upload failed: ${res.status}`);
-    return res.json();
+    return request("/data/upload", form);
   },
 };

@@ -1,0 +1,1484 @@
+[
+  {
+    "start": "2011-06-01",
+    "end": "2011-06-14",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 878,
+        "base": 1983,
+        "predicted": 1122.8,
+        "error": 695.8,
+        "baseError": 1191
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 414,
+        "base": 492,
+        "predicted": 382.2,
+        "error": 271.6,
+        "baseError": 308
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1264,
+        "base": 1639,
+        "predicted": 942.9,
+        "error": 770.5,
+        "baseError": 1077
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 948,
+        "base": 1624,
+        "predicted": 1049.1,
+        "error": 776.1,
+        "baseError": 1358
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 608,
+        "base": 1591,
+        "predicted": 801.8,
+        "error": 466.2,
+        "baseError": 1031
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 325,
+        "base": 219,
+        "predicted": 202.5,
+        "error": 226.1,
+        "baseError": 212
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 730,
+        "base": 771,
+        "predicted": 552.8,
+        "error": 578.2,
+        "baseError": 591
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 618,
+        "base": 828,
+        "predicted": 739.1,
+        "error": 435.7,
+        "baseError": 660
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 840,
+        "base": 338,
+        "predicted": 318.0,
+        "error": 590.4,
+        "baseError": 1030
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 176,
+        "base": 14,
+        "predicted": 0.8,
+        "error": 175.6,
+        "baseError": 178
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 2,
+        "base": 224,
+        "predicted": 131.7,
+        "error": 129.7,
+        "baseError": 222
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 115,
+        "base": 195,
+        "predicted": 180.2,
+        "error": 90.0,
+        "baseError": 118
+      }
+    ]
+  },
+  {
+    "start": "2011-06-15",
+    "end": "2011-06-28",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 624,
+        "base": 1614,
+        "predicted": 843.3,
+        "error": 515.3,
+        "baseError": 1244
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 215,
+        "base": 322,
+        "predicted": 277.8,
+        "error": 162.0,
+        "baseError": 247
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1610,
+        "base": 1526,
+        "predicted": 992.9,
+        "error": 901.9,
+        "baseError": 1052
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 1024,
+        "base": 1437,
+        "predicted": 852.9,
+        "error": 457.3,
+        "baseError": 795
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 588,
+        "base": 808,
+        "predicted": 658.7,
+        "error": 247.9,
+        "baseError": 516
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 131,
+        "base": 280,
+        "predicted": 233.0,
+        "error": 109.6,
+        "baseError": 211
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 432,
+        "base": 644,
+        "predicted": 580.2,
+        "error": 227.0,
+        "baseError": 436
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 583,
+        "base": 719,
+        "predicted": 586.1,
+        "error": 377.1,
+        "baseError": 546
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 373,
+        "base": 1671,
+        "predicted": 535.1,
+        "error": 212.3,
+        "baseError": 1460
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 385,
+        "base": 3,
+        "predicted": 82.9,
+        "error": 384.1,
+        "baseError": 382
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 264,
+        "base": 114,
+        "predicted": 2.1,
+        "error": 264.5,
+        "baseError": 342
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 133,
+        "base": 193,
+        "predicted": 60.2,
+        "error": 77.4,
+        "baseError": 166
+      }
+    ]
+  },
+  {
+    "start": "2011-06-29",
+    "end": "2011-07-12",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1297,
+        "base": 878,
+        "predicted": 673.8,
+        "error": 1068.8,
+        "baseError": 1525
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 222,
+        "base": 414,
+        "predicted": 209.1,
+        "error": 121.1,
+        "baseError": 322
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1723,
+        "base": 1264,
+        "predicted": 852.7,
+        "error": 1356.7,
+        "baseError": 1321
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 1182,
+        "base": 948,
+        "predicted": 699.7,
+        "error": 904.3,
+        "baseError": 1336
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 739,
+        "base": 608,
+        "predicted": 434.6,
+        "error": 484.4,
+        "baseError": 587
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 245,
+        "base": 325,
+        "predicted": 143.9,
+        "error": 169.5,
+        "baseError": 294
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 497,
+        "base": 730,
+        "predicted": 385.4,
+        "error": 345.2,
+        "baseError": 661
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 1185,
+        "base": 618,
+        "predicted": 495.1,
+        "error": 1074.5,
+        "baseError": 1125
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 656,
+        "base": 840,
+        "predicted": 356.3,
+        "error": 572.7,
+        "baseError": 768
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 212,
+        "base": 176,
+        "predicted": 170.5,
+        "error": 196.7,
+        "baseError": 260
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 0,
+        "base": 2,
+        "predicted": 172.6,
+        "error": 172.6,
+        "baseError": 2
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 129,
+        "base": 115,
+        "predicted": 79.2,
+        "error": 70.4,
+        "baseError": 78
+      }
+    ]
+  },
+  {
+    "start": "2011-07-13",
+    "end": "2011-07-26",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1030,
+        "base": 624,
+        "predicted": 489.8,
+        "error": 753.6,
+        "baseError": 960
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 491,
+        "base": 215,
+        "predicted": 154.7,
+        "error": 387.3,
+        "baseError": 344
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1277,
+        "base": 1610,
+        "predicted": 875.1,
+        "error": 674.9,
+        "baseError": 1145
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 1167,
+        "base": 1024,
+        "predicted": 708.6,
+        "error": 659.2,
+        "baseError": 925
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 826,
+        "base": 588,
+        "predicted": 494.8,
+        "error": 500.8,
+        "baseError": 492
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 392,
+        "base": 131,
+        "predicted": 122.3,
+        "error": 322.9,
+        "baseError": 289
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 622,
+        "base": 432,
+        "predicted": 349.6,
+        "error": 399.2,
+        "baseError": 428
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 747,
+        "base": 583,
+        "predicted": 498.1,
+        "error": 440.7,
+        "baseError": 744
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 411,
+        "base": 373,
+        "predicted": 322.9,
+        "error": 307.5,
+        "baseError": 334
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 155,
+        "base": 385,
+        "predicted": 134.9,
+        "error": 118.5,
+        "baseError": 332
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 0,
+        "base": 264,
+        "predicted": 29.6,
+        "error": 29.6,
+        "baseError": 264
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 265,
+        "base": 133,
+        "predicted": 109.0,
+        "error": 187.8,
+        "baseError": 222
+      }
+    ]
+  },
+  {
+    "start": "2011-07-27",
+    "end": "2011-08-09",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1334,
+        "base": 1297,
+        "predicted": 773.0,
+        "error": 763.8,
+        "baseError": 1609
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 452,
+        "base": 222,
+        "predicted": 258.4,
+        "error": 315.2,
+        "baseError": 400
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1760,
+        "base": 1723,
+        "predicted": 1177.9,
+        "error": 1282.1,
+        "baseError": 1767
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 854,
+        "base": 1182,
+        "predicted": 710.5,
+        "error": 398.5,
+        "baseError": 796
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 4288,
+        "base": 739,
+        "predicted": 646.5,
+        "error": 3807.9,
+        "baseError": 3873
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 329,
+        "base": 245,
+        "predicted": 197.0,
+        "error": 213.4,
+        "baseError": 228
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 1075,
+        "base": 497,
+        "predicted": 413.3,
+        "error": 783.7,
+        "baseError": 938
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 696,
+        "base": 1185,
+        "predicted": 677.5,
+        "error": 672.1,
+        "baseError": 1129
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 344,
+        "base": 656,
+        "predicted": 307.6,
+        "error": 301.0,
+        "baseError": 564
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 193,
+        "base": 212,
+        "predicted": 73.4,
+        "error": 145.8,
+        "baseError": 225
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 1,
+        "base": 0,
+        "predicted": 64.1,
+        "error": 63.1,
+        "baseError": 1
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 248,
+        "base": 129,
+        "predicted": 159.6,
+        "error": 218.4,
+        "baseError": 191
+      }
+    ]
+  },
+  {
+    "start": "2011-08-10",
+    "end": "2011-08-23",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1002,
+        "base": 1030,
+        "predicted": 792.2,
+        "error": 758.8,
+        "baseError": 1156
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 263,
+        "base": 491,
+        "predicted": 340.8,
+        "error": 200.6,
+        "baseError": 406
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1949,
+        "base": 1277,
+        "predicted": 881.6,
+        "error": 1393.0,
+        "baseError": 1440
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 570,
+        "base": 1167,
+        "predicted": 844.6,
+        "error": 487.2,
+        "baseError": 835
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1949,
+        "base": 826,
+        "predicted": 730.4,
+        "error": 1432.4,
+        "baseError": 1545
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 222,
+        "base": 392,
+        "predicted": 228.0,
+        "error": 124.2,
+        "baseError": 262
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 862,
+        "base": 622,
+        "predicted": 518.9,
+        "error": 491.5,
+        "baseError": 728
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 1778,
+        "base": 747,
+        "predicted": 525.0,
+        "error": 1515.2,
+        "baseError": 1749
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 205,
+        "base": 411,
+        "predicted": 235.9,
+        "error": 125.1,
+        "baseError": 348
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 289,
+        "base": 155,
+        "predicted": 100.4,
+        "error": 214.4,
+        "baseError": 260
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 210,
+        "base": 0,
+        "predicted": 434.2,
+        "error": 475.4,
+        "baseError": 210
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 326,
+        "base": 265,
+        "predicted": 171.4,
+        "error": 338.0,
+        "baseError": 479
+      }
+    ]
+  },
+  {
+    "start": "2011-08-24",
+    "end": "2011-09-06",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 865,
+        "base": 1334,
+        "predicted": 773.4,
+        "error": 476.2,
+        "baseError": 921
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 174,
+        "base": 452,
+        "predicted": 258.6,
+        "error": 146.0,
+        "baseError": 384
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 2012,
+        "base": 1760,
+        "predicted": 907.0,
+        "error": 1470.8,
+        "baseError": 1976
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 633,
+        "base": 854,
+        "predicted": 723.6,
+        "error": 337.0,
+        "baseError": 415
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 844,
+        "base": 4288,
+        "predicted": 967.6,
+        "error": 756.6,
+        "baseError": 4140
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 277,
+        "base": 329,
+        "predicted": 197.9,
+        "error": 201.7,
+        "baseError": 204
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 386,
+        "base": 1075,
+        "predicted": 656.2,
+        "error": 319.0,
+        "baseError": 839
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 596,
+        "base": 696,
+        "predicted": 476.5,
+        "error": 473.7,
+        "baseError": 798
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 262,
+        "base": 344,
+        "predicted": 196.0,
+        "error": 207.0,
+        "baseError": 296
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 127,
+        "base": 193,
+        "predicted": 119.0,
+        "error": 91.0,
+        "baseError": 186
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 11,
+        "base": 1,
+        "predicted": 126.1,
+        "error": 129.1,
+        "baseError": 12
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 116,
+        "base": 248,
+        "predicted": 152.8,
+        "error": 131.2,
+        "baseError": 232
+      }
+    ]
+  },
+  {
+    "start": "2011-09-07",
+    "end": "2011-09-20",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1229,
+        "base": 1002,
+        "predicted": 864.5,
+        "error": 943.1,
+        "baseError": 1189
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 311,
+        "base": 263,
+        "predicted": 204.5,
+        "error": 236.7,
+        "baseError": 284
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1584,
+        "base": 1949,
+        "predicted": 1040.0,
+        "error": 869.6,
+        "baseError": 1203
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 450,
+        "base": 570,
+        "predicted": 634.5,
+        "error": 441.5,
+        "baseError": 622
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1156,
+        "base": 1949,
+        "predicted": 589.2,
+        "error": 582.0,
+        "baseError": 1805
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 311,
+        "base": 222,
+        "predicted": 213.8,
+        "error": 242.2,
+        "baseError": 277
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 626,
+        "base": 862,
+        "predicted": 506.8,
+        "error": 330.8,
+        "baseError": 420
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 1330,
+        "base": 1778,
+        "predicted": 533.5,
+        "error": 1057.5,
+        "baseError": 2364
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 1428,
+        "base": 205,
+        "predicted": 200.5,
+        "error": 1285.1,
+        "baseError": 1365
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 892,
+        "base": 289,
+        "predicted": 162.8,
+        "error": 880.6,
+        "baseError": 991
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 940,
+        "base": 210,
+        "predicted": 25.2,
+        "error": 963.2,
+        "baseError": 1150
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 323,
+        "base": 326,
+        "predicted": 123.3,
+        "error": 226.7,
+        "baseError": 427
+      }
+    ]
+  },
+  {
+    "start": "2011-09-21",
+    "end": "2011-10-04",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 664,
+        "base": 865,
+        "predicted": 868.9,
+        "error": 543.5,
+        "baseError": 723
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 285,
+        "base": 174,
+        "predicted": 248.7,
+        "error": 142.5,
+        "baseError": 197
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1950,
+        "base": 2012,
+        "predicted": 1004.6,
+        "error": 1182.0,
+        "baseError": 1668
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 368,
+        "base": 633,
+        "predicted": 478.7,
+        "error": 191.3,
+        "baseError": 457
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1472,
+        "base": 844,
+        "predicted": 756.6,
+        "error": 777.2,
+        "baseError": 844
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 284,
+        "base": 277,
+        "predicted": 270.5,
+        "error": 172.7,
+        "baseError": 283
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 468,
+        "base": 386,
+        "predicted": 417.6,
+        "error": 241.6,
+        "baseError": 288
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 704,
+        "base": 596,
+        "predicted": 562.1,
+        "error": 335.9,
+        "baseError": 576
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 521,
+        "base": 262,
+        "predicted": 334.6,
+        "error": 363.8,
+        "baseError": 403
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 275,
+        "base": 127,
+        "predicted": 184.8,
+        "error": 159.2,
+        "baseError": 198
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 194,
+        "base": 11,
+        "predicted": 85.2,
+        "error": 147.6,
+        "baseError": 187
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 368,
+        "base": 116,
+        "predicted": 198.1,
+        "error": 288.3,
+        "baseError": 328
+      }
+    ]
+  },
+  {
+    "start": "2011-10-05",
+    "end": "2011-10-18",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 757,
+        "base": 1229,
+        "predicted": 771.2,
+        "error": 682.8,
+        "baseError": 802
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 383,
+        "base": 311,
+        "predicted": 216.7,
+        "error": 232.3,
+        "baseError": 366
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 3887,
+        "base": 1584,
+        "predicted": 949.4,
+        "error": 3112.4,
+        "baseError": 2921
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 354,
+        "base": 450,
+        "predicted": 390.6,
+        "error": 305.2,
+        "baseError": 422
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1205,
+        "base": 1156,
+        "predicted": 746.0,
+        "error": 772.2,
+        "baseError": 1055
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 349,
+        "base": 311,
+        "predicted": 215.6,
+        "error": 175.8,
+        "baseError": 318
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 602,
+        "base": 626,
+        "predicted": 374.8,
+        "error": 301.0,
+        "baseError": 460
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 505,
+        "base": 1330,
+        "predicted": 568.7,
+        "error": 385.7,
+        "baseError": 1235
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 234,
+        "base": 1428,
+        "predicted": 381.7,
+        "error": 209.1,
+        "baseError": 1370
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 218,
+        "base": 892,
+        "predicted": 290.7,
+        "error": 138.9,
+        "baseError": 830
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 203,
+        "base": 940,
+        "predicted": 187.1,
+        "error": 205.9,
+        "baseError": 1125
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 282,
+        "base": 323,
+        "predicted": 161.7,
+        "error": 203.7,
+        "baseError": 323
+      }
+    ]
+  },
+  {
+    "start": "2011-10-19",
+    "end": "2011-11-01",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 657,
+        "base": 664,
+        "predicted": 655.7,
+        "error": 518.7,
+        "baseError": 565
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 236,
+        "base": 285,
+        "predicted": 272.3,
+        "error": 163.5,
+        "baseError": 225
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 983,
+        "base": 1950,
+        "predicted": 1141.2,
+        "error": 763.8,
+        "baseError": 1315
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 171,
+        "base": 368,
+        "predicted": 279.7,
+        "error": 153.9,
+        "baseError": 211
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1491,
+        "base": 1472,
+        "predicted": 756.3,
+        "error": 871.5,
+        "baseError": 1081
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 293,
+        "base": 284,
+        "predicted": 250.5,
+        "error": 172.7,
+        "baseError": 291
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 339,
+        "base": 468,
+        "predicted": 434.5,
+        "error": 248.9,
+        "baseError": 343
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 618,
+        "base": 704,
+        "predicted": 503.5,
+        "error": 459.3,
+        "baseError": 714
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 677,
+        "base": 521,
+        "predicted": 264.6,
+        "error": 463.8,
+        "baseError": 542
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 236,
+        "base": 275,
+        "predicted": 160.7,
+        "error": 124.3,
+        "baseError": 261
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 172,
+        "base": 194,
+        "predicted": 171.8,
+        "error": 142.2,
+        "baseError": 244
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 194,
+        "base": 368,
+        "predicted": 167.4,
+        "error": 136.6,
+        "baseError": 362
+      }
+    ]
+  },
+  {
+    "start": "2011-11-02",
+    "end": "2011-11-15",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 2728,
+        "base": 757,
+        "predicted": 498.4,
+        "error": 2262.6,
+        "baseError": 2499
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 393,
+        "base": 383,
+        "predicted": 204.9,
+        "error": 270.9,
+        "baseError": 320
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 3824,
+        "base": 3887,
+        "predicted": 1065.0,
+        "error": 2944.2,
+        "baseError": 4499
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 261,
+        "base": 354,
+        "predicted": 197.9,
+        "error": 156.7,
+        "baseError": 231
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 2680,
+        "base": 1205,
+        "predicted": 857.0,
+        "error": 1973.8,
+        "baseError": 1867
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 395,
+        "base": 349,
+        "predicted": 212.5,
+        "error": 211.5,
+        "baseError": 254
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 1000,
+        "base": 602,
+        "predicted": 393.0,
+        "error": 675.4,
+        "baseError": 778
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 1262,
+        "base": 505,
+        "predicted": 352.8,
+        "error": 968.4,
+        "baseError": 963
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 1323,
+        "base": 234,
+        "predicted": 287.8,
+        "error": 1139.6,
+        "baseError": 1219
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 181,
+        "base": 218,
+        "predicted": 119.8,
+        "error": 70.2,
+        "baseError": 113
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 242,
+        "base": 203,
+        "predicted": 79.1,
+        "error": 170.7,
+        "baseError": 149
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 369,
+        "base": 282,
+        "predicted": 142.1,
+        "error": 307.5,
+        "baseError": 409
+      }
+    ]
+  },
+  {
+    "start": "2011-11-16",
+    "end": "2011-11-29",
+    "items": [
+      {
+        "sku": "85123A",
+        "name": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "actual": 1246,
+        "base": 657,
+        "predicted": 1218.4,
+        "error": 402.2,
+        "baseError": 849
+      },
+      {
+        "sku": "22423",
+        "name": "REGENCY CAKESTAND 3 TIER",
+        "actual": 383,
+        "base": 236,
+        "predicted": 322.6,
+        "error": 194.6,
+        "baseError": 271
+      },
+      {
+        "sku": "85099B",
+        "name": "JUMBO BAG RED RETROSPOT",
+        "actual": 1475,
+        "base": 983,
+        "predicted": 1448.2,
+        "error": 617.2,
+        "baseError": 1050
+      },
+      {
+        "sku": "47566",
+        "name": "PARTY BUNTING",
+        "actual": 518,
+        "base": 171,
+        "predicted": 277.4,
+        "error": 425.8,
+        "baseError": 449
+      },
+      {
+        "sku": "84879",
+        "name": "ASSORTED COLOUR BIRD ORNAMENT",
+        "actual": 1832,
+        "base": 1491,
+        "predicted": 1436.2,
+        "error": 1029.8,
+        "baseError": 1615
+      },
+      {
+        "sku": "22457",
+        "name": "NATURAL SLATE HEART CHALKBOARD ",
+        "actual": 350,
+        "base": 293,
+        "predicted": 336.5,
+        "error": 182.1,
+        "baseError": 199
+      },
+      {
+        "sku": "20725",
+        "name": "LUNCH BAG RED RETROSPOT",
+        "actual": 545,
+        "base": 339,
+        "predicted": 674.4,
+        "error": 190.6,
+        "baseError": 358
+      },
+      {
+        "sku": "21212",
+        "name": "PACK OF 72 RETROSPOT CAKE CASES",
+        "actual": 530,
+        "base": 618,
+        "predicted": 750.8,
+        "error": 345.4,
+        "baseError": 642
+      },
+      {
+        "sku": "22469",
+        "name": "HEART OF WICKER SMALL",
+        "actual": 1121,
+        "base": 677,
+        "predicted": 563.2,
+        "error": 789.2,
+        "baseError": 1024
+      },
+      {
+        "sku": "22720",
+        "name": "SET OF 3 CAKE TINS PANTRY DESIGN ",
+        "actual": 230,
+        "base": 236,
+        "predicted": 219.7,
+        "error": 147.7,
+        "baseError": 118
+      },
+      {
+        "sku": "22722",
+        "name": "SET OF 6 SPICE TINS PANTRY DESIGN",
+        "actual": 209,
+        "base": 172,
+        "predicted": 173.9,
+        "error": 125.9,
+        "baseError": 227
+      },
+      {
+        "sku": "22960",
+        "name": "JAM MAKING SET WITH JARS",
+        "actual": 507,
+        "base": 194,
+        "predicted": 213.1,
+        "error": 401.5,
+        "baseError": 415
+      }
+    ]
+  }
+]

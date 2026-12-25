@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { auth } from "../api/client.js";
 import Logo from "../components/Logo.jsx";
 
 export default function Login() {
@@ -7,9 +8,12 @@ export default function Login() {
   const [user, setUser] = useState("");
   const [password, setPassword] = useState("");
 
-  const onSubmit = (e) => {
+  const [error, setError] = useState("");
+  const onSubmit = async (e) => {
     e.preventDefault();
-    // TODO: call the auth endpoint. For the demo, any input opens the dashboard.
+    if (!auth) return setError("Supabase sign-in is not configured.");
+    const result = await auth.signInWithPassword({ email: user.trim(), password });
+    if (result.error) return setError(result.error.message);
     navigate("/app");
   };
 
@@ -22,9 +26,9 @@ export default function Login() {
           <p>Sign in to see today's orders, transfer suggestions and stock at risk across your depots.</p>
         </div>
         <ul className="login-points">
-          <li><span>1</span>Forecasts that account for days the shelf was empty</li>
-          <li><span>2</span>Transfers between depots suggested before new orders</li>
-          <li><span>3</span>Every order explained in rupees, approved by you</li>
+          <li><span>1</span>Check for days with no closing stock</li>
+          <li><span>2</span>Compare sales and stock across depots</li>
+          <li><span>3</span>Review the cost of each suggested order</li>
         </ul>
         <span className="login-foot">Built for the Build to Lead Challenge 2026</span>
       </aside>
@@ -37,26 +41,20 @@ export default function Login() {
           </div>
           <form className="stack-md" onSubmit={onSubmit}>
             <label className="field">
-              Email or mobile number
-              <input type="text" autoComplete="username" placeholder="name@company.com" value={user} onChange={(e) => setUser(e.target.value)} />
+              Email
+              <input required type="email" autoComplete="username" placeholder="name@company.com" value={user} onChange={(e) => setUser(e.target.value)} />
             </label>
             <label className="field">
               <span className="row-between">
                 <span>Password</span>
-                <a href="#forgot" className="field-link">Forgot password?</a>
               </span>
               <input type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
             </label>
-            <label className="checkbox">
-              <input type="checkbox" /> Keep me signed in on this device
-            </label>
+            {error && <p role="alert" className="text-red">{error}</p>}
             <button type="submit" className="btn btn-primary full">Sign in</button>
           </form>
           <div className="divider"><span />or<span /></div>
           <Link to="/app" className="btn btn-outline full">Explore with demo data</Link>
-          <p className="muted small center">
-            New distributor? <a href="#request" className="strong">Request access</a>
-          </p>
         </div>
       </main>
     </div>

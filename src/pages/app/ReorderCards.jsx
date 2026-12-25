@@ -1,11 +1,10 @@
-import { useMemo, useState } from "react";
-import { useOutletContext } from "react-router-dom";
+import { useState } from "react";
+import { Effects } from "../../components/RegionalPanel.jsx";
+import { Link, useOutletContext } from "react-router-dom";
 import { ComposedChart, Area, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import Badge from "../../components/Badge.jsx";
 import { inr, num } from "../../lib/format.js";
-import { orderQty, forecastSeries } from "../../lib/reorder.js";
-import { PLAN } from "../../data/sampleData.js";
-import { api } from "../../api/client.js";
+import { orderQty } from "../../lib/reorder.js";
 
 export default function ReorderCards() {
   const { orders, approvedOrders, setOrderApproved } = useOutletContext();
@@ -14,25 +13,18 @@ export default function ReorderCards() {
   const [delay, setDelay] = useState(0);
 
   const order = orders.find((o) => o.id === selectedId) ?? orders[0];
-  const series = useMemo(() => (order ? forecastSeries(order) : []), [order]);
+  const series = order?.series;
 
-  if (!order) return <p className="muted">Loading…</p>;
+  if (!order) return <p className="muted">No replenishment needed under the current baseline.</p>;
 
   const qty = orderQty(order);
   const wiQty = orderQty(order, lift, delay);
   const diff = (wiQty - qty) * order.unitCost;
   const isApproved = !!approvedOrders[order.id];
-  const maxDriver = Math.max(...order.drivers.map((d) => d[1]));
-
-  const approve = async () => {
-    await api.approveOrder(order.id, Math.round(qty));
-    setOrderApproved(order.id, true);
-  };
-
   return (
     <section className="split">
       <div className="order-list">
-        <p className="muted small">Transfers are checked first. Orders appear only where no depot has spare stock.</p>
+        <p className="muted small">Demand before transfers. Review marks are temporary and do not place orders.</p>
         {orders.map((o) => {
           const active = o.id === order.id;
           const done = !!approvedOrders[o.id];
@@ -40,7 +32,7 @@ export default function ReorderCards() {
             <button key={o.id} className={`order-item ${active ? "active" : ""}`} onClick={() => setSelectedId(o.id)} aria-pressed={active}>
               <span className="row-between">
                 <strong>{o.sku}</strong>
-                <Badge tone={done ? "green" : "amber"}>{done ? "Approved" : "To review"}</Badge>
+                <Badge tone={done ? "green" : "amber"}>{done ? "Reviewed" : "To review"}</Badge>
               </span>
               <span className="muted small">
                 {o.depot} depot · {num(orderQty(o))} units
@@ -57,63 +49,49 @@ export default function ReorderCards() {
               <div className="eyebrow">{order.depot} depot · {order.sku}</div>
               <div className="big-number">{num(qty)} units</div>
               <div className="muted">
-                {inr(qty * order.unitCost)} cash needed · arrives in {PLAN.leadTimeDays} days
+                {inr(qty * order.unitCost)} cash needed · arrives in {order.lead} days
               </div>
             </div>
             <div className="mini-stats">
-              <div><div className="mini-value">{num(order.p50 * 10)}</div><div className="muted xsmall">P50 demand, 10 days</div></div>
-              <div><div className="mini-value">{num(order.p90 * 10)}</div><div className="muted xsmall">P90 demand, 10 days</div></div>
-              <div><div className="mini-value text-red">{num(order.rawDaily * 10)}</div><div className="muted xsmall">Sales-only forecast</div></div>
+              <div><div className="mini-value">{num(order.stock)}</div><div className="muted xsmall">Units on hand</div></div>
+              <div><div className="mini-value">{order.daily.toFixed(1)}</div><div className="muted xsmall">Daily sales</div></div>
+              <div><div className="mini-value">{num(order.week)}</div><div className="muted xsmall">Next 7 days</div></div>
             </div>
           </div>
 
-          <div className="chart-box" role="img" aria-label="Forecast for the next 10 days with a P50 to P90 band, above the sales-only forecast">
+          {order.impact && <div className="stack-sm demand-box">
+            <div className="row-between wrap"><strong>Demand factors · 14 days</strong>
+              <strong>{num(order.impact.standard)} → {num(order.impact.planned)} units</strong></div>
+            <Effects impact={order.impact} />
+            {order.impact.supply && <div className="small">Safety stock · <strong>{order.impact.supply.safetyStock} extra units</strong> for {order.impact.supply.bufferDays} days of delay · {order.impact.supply.receipts} reported receipts in 90 days</div>}
+            <Link to="/app/regional" className="small">View planning assumptions →</Link>
+          </div>}
+          <div className="chart-box" role="img" aria-label="Fourteen-day demand outlook">
             <ResponsiveContainer width="100%" height={200}>
               <ComposedChart data={series} margin={{ top: 10, right: 10, bottom: 0, left: -10 }}>
                 <CartesianGrid stroke="#E3ECEA" vertical={false} />
                 <XAxis dataKey="day" scale="point" padding={{ left: 12, right: 12 }} tick={{ fontSize: 12, fill: "#5C7377" }} tickLine={false} axisLine={false} />
                 <YAxis tick={{ fontSize: 12, fill: "#5C7377" }} tickLine={false} axisLine={false} domain={["dataMin - 10", "dataMax + 10"]} />
                 <Tooltip />
-                <Area type="monotone" dataKey="band" name="P50–P90 band" stroke="none" fill="#2A9D8F" fillOpacity={0.18} />
-                <Line type="monotone" dataKey="p50" name="P50 forecast" stroke="#2A9D8F" strokeWidth={3} dot={false} />
-                <Line type="monotone" dataKey="salesOnly" name="Sales-only forecast" stroke="#D9534F" strokeWidth={2.5} strokeDasharray="7 6" dot={false} />
+                {series[0].regional != null && <Line dataKey="regional" name="Regional comparison" dot={false} stroke="#c27523" strokeDasharray="5 4" />}
+                <Line type="monotone" dataKey="baseline" name="Sales baseline" stroke="#919DA1" strokeDasharray="4 3" />
+                {order.drivers?.length > 0 && <Area dataKey="band" name="P10–P90 estimate" fill="#2A9D8F" stroke="none" fillOpacity={0.18} />}
+                {order.drivers?.length > 0 && <Line dataKey="p50" name="Median demand" stroke="#0E4D57" strokeWidth={3} dot={false} />}
+                <Line dataKey="planned" name="Adjusted demand" stroke="#7047ae" strokeWidth={3} dot={false} />
               </ComposedChart>
             </ResponsiveContainer>
           </div>
-          <div className="legend">
-            <span><span className="legend-swatch" />P50–P90 band (StockTwin)</span>
-            <span><span className="legend-dash" />Forecast from raw sales only</span>
+          <div className="note">
+            {order.drivers?.length > 0 ? <>
+              <strong>14-day outlook</strong> · Adjusted demand in purple, median demand in teal, estimated P10–P90 range shaded, four-week baseline in grey. {series[0].regional != null && "Orange shows the experimental regional model."}
+              <p>Largest model contributions versus the reference prediction, averaged in units per day</p>
+              {order.drivers.map(([name, value]) => <div key={name}>{name} · {value > 0 ? "+" : ""}{value.toFixed(1)}</div>)}
+            </> : "Limited history. The chart uses the four-week baseline and the purple line includes planning adjustments."}
+            <p>Cover {order.lead} days of lead time plus 7 days, less {num(order.stock)} units on hand. Beyond day 14 we use the forecast average.</p>
           </div>
-
-          <div className="stack-sm">
-            <div className="eyebrow">Why this quantity · top 3 reasons</div>
-            {order.drivers.map(([label, value]) => (
-              <div className="driver" key={label}>
-                <span>{label}</span>
-                <div className="driver-track">
-                  <div className="driver-fill" style={{ width: `${Math.round((value / maxDriver) * 100)}%` }} />
-                </div>
-                <strong className="right">+{value}</strong>
-              </div>
-            ))}
-          </div>
-
-          <div className="note">{order.note}</div>
-
-          <div className="row wrap">
-            {isApproved ? (
-              <>
-                <span className="done-chip">Approved · PO sent for review</span>
-                <button className="btn btn-outline" onClick={() => setOrderApproved(order.id, false)}>Undo</button>
-              </>
-            ) : (
-              <>
-                <button className="btn btn-primary" onClick={approve}>Approve order</button>
-                <button className="btn btn-outline">Edit quantity</button>
-              </>
-            )}
-            <span className="muted small">Nothing is ordered until you approve.</span>
-          </div>
+          <button className="btn btn-outline" onClick={() => setOrderApproved(order.id, !isApproved)}>
+            {isApproved ? "Undo review" : "Mark reviewed"}
+          </button>
         </div>
 
         <div className="card card-lg stack-md">
@@ -123,7 +101,7 @@ export default function ReorderCards() {
           </div>
           <div className="grid-auto-220">
             <label className="slider">
-              <span className="row-between"><span>Festival rush</span><strong>+{lift}%</strong></span>
+              <span className="row-between"><span>Additional demand lift</span><strong>+{lift}%</strong></span>
               <input type="range" min="0" max="50" step="5" value={lift} onChange={(e) => setLift(Number(e.target.value))} />
             </label>
             <label className="slider">

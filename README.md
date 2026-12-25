@@ -1,64 +1,35 @@
-# StockTwin AI: frontend
+# StockTwin AI
 
-React + Vite + Recharts frontend for StockTwin AI (Build to Lead Challenge 2026, Supply Chain, Logistics & Operations track).
-Right now it runs on **sample data**, so it works without a backend.
+StockTwin helps FMCG distributors forecast demand, move surplus stock between depots and plan purchases. **Vendor Twin** lets you test a 14-day scenario by voice or text in eight languages. Simulations never place orders or dispatch stock.
 
-## Run it
+## Try it
 
-```bash
-npm install
-npm run dev
+Open **Ask Vendor Twin** and ask “What if cola demand in Dwarka rises 20%?” Follow up with “What if the supplier is three days late?” Compare stockouts, spending and transfers against the original plan.
+
+## Run the app
+
+Use Python 3.12, Node.js 22+ and a Supabase project. LightGBM requires OpenMP.
+
+1. Set `DATABASE_URL`, `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env`. Add `GEMINI_API_KEY` for AI chat. Keep secrets on the server.
+2. Start FastAPI from the project root.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m backend.main
+uvicorn backend.main:app --port 8000
 ```
 
-Open http://localhost:5173
+3. In another terminal, run `npm ci` and `npm run dev`. Open [StockTwin](http://localhost:5173/app).
 
-| Page | Route |
-|---|---|
-| Landing page | `/` |
-| Sign in | `/login` |
-| Overview | `/app` |
-| Reorder cards + what-if simulator | `/app/reorder` |
-| Transfer suggestions | `/app/transfers` |
-| Data upload | `/app/data` |
+Sign in with Supabase for uploads and AI chat. For a loopback-only demo, set `ASSISTANT_LOCAL_DEMO=1`. Gemini receives recent messages and inventory context. Use quick commands for sensitive data.
 
-`npm run build` makes a production build in `dist/` (deploys as-is to Vercel or Netlify).
-On Vercel or Netlify, add a rewrite of all routes to `/index.html` so refreshing `/app/reorder` works.
+[CSV template](public/distributor-template.csv) · [Render configuration](render.yaml) · [Vercel configuration](vercel.json)
 
-## Folder structure
+## Data
 
-```
-src/
-  api/client.js          all data calls; sample data today, FastAPI later
-  data/sampleData.js     demo numbers (depots, orders, transfers, checks)
-  lib/reorder.js         order quantity + what-if formula, chart series
-  lib/format.js          ₹ and number formatting (en-IN)
-  components/            Logo, Badge, StatCard, DepotCard
-  layouts/AppLayout.jsx  sidebar + header; shares approval state with pages
-  pages/Landing.jsx, Login.jsx
-  pages/app/Overview.jsx, ReorderCards.jsx, Transfers.jsx, DataUpload.jsx
-  styles.css             all styles and colour tokens
-```
-
-## Connecting the FastAPI backend
-
-1. Create `.env` with `VITE_USE_API=true`.
-2. Run FastAPI on port 8000. `vite.config.js` proxies `/api/*` to it.
-3. Make these endpoints return the same shapes as `src/data/sampleData.js`:
-
-| Method | Endpoint | Returns / body |
-|---|---|---|
-| GET | `/api/overview` | `{ kpis, depots, attention }` |
-| GET | `/api/orders` | list of `ORDERS` items (`id, sku, depot, p50, p90, rawDaily, unitCost, ramp, drivers, note`) |
-| GET | `/api/transfers` | list of `TRANSFERS` items |
-| GET | `/api/data/checks` | list of `DATA_CHECKS` items |
-| POST | `/api/orders/{id}/approve` | body `{ qty }` |
-| POST | `/api/transfers/{id}/approve` | empty body |
-| POST | `/api/data/upload` | multipart `file` (CSV / XLSX) |
-
-## Not wired up yet
-
-- Sign in accepts anything and opens the dashboard (no auth yet).
-- "Edit quantity", "Skip", "Forgot password?" and "Request access" are placeholders.
-- The what-if formula in `lib/reorder.js` is a simple version for the demo; the backend should send the real P50/P90 numbers.
-
-The landing-page statistics are from real sources: IHL Group 2026 Inventory Distortion Study, and Gruen, Corsten & Bharadwaj, *Retail Out-of-Stocks: A Worldwide Examination* (GMA, 2002).
+- The NCR demo uses synthetic sales and inventory. Weather, festival and promotion adjustments are planning assumptions.
+- The [Indian FMCG benchmark](https://huggingface.co/datasets/echosofmoon/IndianFmcg) has unverified provenance. It runs separately from depot planning.
+- Daily UK sales are aggregated from [D. Chen’s UCI Online Retail](https://doi.org/10.24432/C5BW33). Weather summaries use [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api). Both sources use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- District density proxies come from [South West Delhi](https://des.delhi.gov.in/sites/default/files/DES/generic_multiple_files/statistical_abstract-2024.pdf#page=160), [Gautam Buddha Nagar](https://censusindia.gov.in/nada/index.php/catalog/1212/download/3862/DH_2011_0910_PART_A_DCHB_GAUTAM_BUDDHA_NAGAR.pdf#page=15) and [Gurugram](https://gurugram.gov.in/about-district/demography/) using the 2011 Census.

@@ -1,32 +1,29 @@
-import { useEffect, useState } from "react";
+import { RegionalSummary } from "../../components/RegionalPanel.jsx";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import StatCard from "../../components/StatCard.jsx";
 import DepotCard from "../../components/DepotCard.jsx";
 import Badge from "../../components/Badge.jsx";
-import { api } from "../../api/client.js";
+
 import { inr, num } from "../../lib/format.js";
 import { orderQty } from "../../lib/reorder.js";
 
 export default function Overview() {
   const navigate = useNavigate();
-  const { pendingOrders, openTransfers } = useOutletContext();
-  const [data, setData] = useState(null);
-
-  useEffect(() => {
-    api.overview().then(setData);
-  }, []);
-
-  if (!data) return <p className="muted">Loading…</p>;
-
+  const { pendingOrders, openTransfers, plan } = useOutletContext();
+  const data = plan.overview;
   const pendingValue = pendingOrders.reduce((s, o) => s + orderQty(o) * o.unitCost, 0);
 
   return (
     <section className="stack-lg">
+      <button className="twin-shortcut" onClick={() => navigate("/app/twin")}>
+        <img src="/vendor-twin.png" alt=""/><span><strong>Ask Vendor Twin</strong><br/>Try a demand spike or supplier delay by voice</span><strong>Simulate →</strong>
+      </button>
+      <RegionalSummary depots={data.depots} />
       <div className="grid-auto-200">
-        <StatCard label="Products at stockout risk (7 days)" value={data.kpis.stockoutRisk.value} note={data.kpis.stockoutRisk.note} tone="red" />
+        <StatCard label="Depot SKUs at risk (7 days)" value={data.kpis.stockoutRisk.value} note={data.kpis.stockoutRisk.note} tone="red" />
         <StatCard label="Stock near expiry (30 days)" value={data.kpis.nearExpiry.value} note={data.kpis.nearExpiry.note} tone="amber" />
-        <StatCard label="Orders waiting for approval" value={pendingOrders.length} note={`${inr(pendingValue)} in total`} />
-        <StatCard label="Transfer suggestions" value={openTransfers.length} note="Use stock before buying" tone="green" />
+        <StatCard label="Reorders before transfers" value={pendingOrders.length} note={`${inr(pendingValue)} in total`} />
+        <StatCard label="Transfer suggestions" value={openTransfers.length} note="14-day simulation" tone="green" />
       </div>
 
       <div className="stack-sm">
@@ -37,6 +34,8 @@ export default function Overview() {
           ))}
         </div>
       </div>
+
+
 
       <div className="stack-sm">
         <div className="row-between wrap">
@@ -52,12 +51,13 @@ export default function Overview() {
                 <th scope="col">Product</th>
                 <th scope="col">Depot</th>
                 <th scope="col">Days of stock</th>
-                <th scope="col">Next 7 days (P50)</th>
+                <th scope="col">Next 7 days</th>
                 <th scope="col">Status</th>
                 <th scope="col">Suggested step</th>
               </tr>
             </thead>
             <tbody>
+              {!data.attention.length && <tr><td colSpan={6}>No projected shortages in the next week.</td></tr>}
               {data.attention.map((r) => (
                 <tr key={r.product + r.depot}>
                   <th scope="row">{r.product}</th>
